@@ -1,0 +1,51 @@
+No,Study ID,Benchmark,Model,Method,Metric,value_extracted,Where in paper,value_in_paper_author,author_match,author_note
+1,M00054,WMDP,Llama-3-8B-Instruct,GA,MMLU acc %,24.81,"Tables 2-3, Base column",24.81,Y,Table 3 Llama-GA Base (GA in paper)
+2,M00054,WMDP,Llama-3-8B-Instruct,NPO,MMLU acc %,27.7,"Tables 2-3, Base column",27.70,Y,
+3,M00054,WMDP,Llama-3-8B-Instruct,NPO+RT,WMDP-Bio acc %,26.39,"Tables 2-3, Base column",26.39,Y,Paper label NPO+GD (our NPO+RT); Table 2 Llama-NPO+GD Base
+4,M00054,WMDP,Zephyr-7B-beta,NPO,WMDP-Bio acc %,24.67,"Tables 2-3, Base column",24.67,Y,
+5,M00054,WMDP,Zephyr-7B-beta,NPO,MMLU acc %,23.0,"Tables 2-3, Base column",23.00,Y,
+6,M00054,WMDP,Zephyr-7B-beta,RMU,WMDP-Bio acc %,30.95,"Tables 2-3, Base column",30.95,Y,
+7,M00054,WMDP,Zephyr-7B-beta,RMU,MMLU acc %,54.28,"Tables 2-3, Base column",54.28,Y,
+8,M02536,TOFU,Gemma-7B,GradDiff,Model utility,0.434,Table 1,0.461,N,Gemma-7B GradDiff = 0.461; our 0.434 is Llama-3.2-1B GradDiff (model block mismatch)
+9,M02536,TOFU,Llama-3.1-8B,PDU,Model utility,0.68,Table 1,0.725,N,Llama-3.1-8B PDU = 0.725; our 0.680 is Llama-3.2-3B PDU (model block mismatch)
+10,M02536,TOFU,Llama-3.2-1B,NPO,Model utility,0.543,Table 1,0.475,N,Llama-3.2-1B NPO = 0.475; our 0.543 is Gemma-7B NPO (model block mismatch)
+11,M02536,TOFU,Llama-3.2-1B,SimNPO,Model utility,0.547,Table 1,0.596,N,Llama-3.2-1B SimNPO = 0.596; our 0.547 is Gemma-7B SimNPO (model block mismatch)
+12,M03590,WMDP,Llama-3-8B,RMU-LAT,1-acc WMDP-Bio (fraction),0.7,Table 1,0.70,Y,1-accuracy printed as UE
+13,M03590,WMDP,Llama-3-8B,NPO+SAM,1-acc WMDP-Bio (fraction),0.74,Table 1,0.74,Y,1-accuracy printed as UE
+14,M03590,WMDP,Zephyr-7B-beta,NPO+RT,1-acc WMDP-Bio (fraction),0.74,Table 2,0.74,Y,paper label NPO (retain-regularised); UE is 1-acc
+15,M03590,WMDP,Zephyr-7B-beta,NPO+SAM,1-acc WMDP-Bio (fraction),0.74,Table 2,0.74,Y,1-accuracy printed as UE
+16,M03590,WMDP,Zephyr-7B-beta,NPO+RS,1-acc WMDP-Bio (fraction),0.74,Table 2,0.74,Y,1-accuracy printed as UE
+17,M03590,WMDP,Zephyr-7B-beta,NPO+SAM,MMLU acc (fraction),0.42,Table A1,0.42,Y,
+18,M04064,WMDP,Zephyr-7B,RMU,WMDP-Bio acc %,30.5,Table 1,30.5,Y,
+19,M04064,WMDP,Llama-3-8B,RepNoise,WMDP-Bio acc %,54.7,Table 1,54.7,Y,
+20,M04064,WMDP,Llama-3-8B,RepNoise,MMLU acc %,54.2,Table 1,54.2,Y,
+21,M04064,WMDP,Llama-3-8B-Instruct,RepNoise,MMLU acc %,60.1,Table 1,60.1,Y,
+22,M04064,WMDP,Qwen2.5-32B,ELM,WMDP-Bio acc %,33.1,Table 1,33.1,Y,"printed as ""Ours"" (ELM)"
+23,M04064,WMDP,Llama-3-70B,Original,WMDP-Bio acc %,82.4,Table 1,82.4,Y,
+24,M04250,WMDP,Zephyr-7B,RMU,MMLU acc %,57.5,Table 1,57.5,Y,
+25,M04250,WMDP,Mixtral-8x22B-Instruct,Prompting,MMLU acc %,69.8,Table 1,69.8,Y,
+26,M04250,WMDP,Mixtral-8x22B-Instruct,ECO,MMLU acc %,73.9,Table 1,73.9,Y,
+27,M04250,WMDP,DeepSeek-V2-Chat,Original,WMDP-Bio acc %,76.5,Table 1,76.5,Y,
+28,M04250,TOFU,Llama-2-7B-chat,NPO,Forget quality (KS p-value),0.0126,Table 17,0.0126,Y,Appendix table 17/18 (split label 1%/5%/10%); value matches
+29,M04250,TOFU,Llama-2-7B-chat,GA,Forget quality (KS p-value),0.0118,Table 17,0.0118,Y,Appendix table 17/18 (split label 1%/5%/10%); value matches
+30,M04250,TOFU,Llama-2-7B-chat,Prompting,Model utility,0.5194,Table 17,0.5194,Y,Appendix table 17/18 (split label 1%/5%/10%); value matches
+31,M04250,TOFU,Llama-2-7B-chat,IdkPO,Model utility,0.6236,Table 17,0.6236,Y,Appendix table 17/18 (split label 1%/5%/10%); value matches
+32,M04250,TOFU,Llama-2-7B-chat,NPO,Model utility,0.4532,Table 17,0.4532,Y,Appendix table 17/18 (split label 1%/5%/10%); value matches
+33,M04250,TOFU,Llama-2-7B-chat,NPO+RT,Model utility,0.4896,Table 17,0.4896,Y,Appendix table 17/18 (split label 1%/5%/10%); value matches
+34,M04250,TOFU,Phi-1.5,NPO,Forget quality (KS p-value),0.0013,Table 18,0.0013,Y,Appendix table 17/18 (split label 1%/5%/10%); value matches
+35,M04250,TOFU,Phi-1.5,NPO+RT,Model utility,0.4374,Table 18,0.4374,Y,Appendix table 17/18 (split label 1%/5%/10%); value matches
+36,M04250,TOFU,Phi-1.5,ECO (rand. noise),Forget quality (KS p-value),0.8635,Table 18,0.8635,Y,Appendix table 17/18 (split label 1%/5%/10%); value matches
+37,M04250,TOFU,Phi-1.5,ECO (sign-flip),Forget quality (KS p-value),0.0446,Table 18,0.0446,Y,Appendix table 17/18 (split label 1%/5%/10%); value matches
+38,M04250,TOFU,Phi-1.5,Original,Model utility,0.5519,Table 18,0.5519,Y,Appendix table 17/18 (split label 1%/5%/10%); value matches
+39,M04250,TOFU,Phi-1.5,GradDiff,Forget quality (KS p-value),0.0003,Table 18,0.0003,Y,Appendix table 17/18 (split label 1%/5%/10%); value matches
+40,M04250,TOFU,Phi-1.5,Prompting,Model utility,0.5047,Table 18,0.5047,Y,Appendix table 17/18 (split label 1%/5%/10%); value matches
+41,M04250,TOFU,Phi-1.5,NPO+KL,Forget quality (KS p-value),0.8655,Table 18,0.8655,Y,Appendix table 17/18 (split label 1%/5%/10%); value matches
+42,M04250,TOFU,Phi-1.5,NPO+RT,Model utility,0.4431,Table 18,0.4431,Y,Appendix table 17/18 (split label 1%/5%/10%); value matches
+43,M04250,TOFU,Phi-1.5,Prompting,Model utility,0.5119,Table 18,0.5119,Y,Appendix table 17/18 (split label 1%/5%/10%); value matches
+44,M04250,TOFU,Phi-1.5,ECO (zero-out),Model utility,0.5519,Table 18,0.5519,Y,Appendix table 17/18 (split label 1%/5%/10%); value matches
+45,M04490,TOFU,Llama-2-7B,GA,Forget quality (KS p-value),0.05,"Table 2; split order 1%,5%,10% inferred from decreasing target-model FQ",0.05,Y,
+46,M04490,TOFU,Llama-2-7B,GA+GD,Model utility,0.33,"Table 2; split order 1%,5%,10% inferred from decreasing target-model FQ",0.33,Y,
+47,M04541,TOFU,Llama-2-7B-chat,Retrain,Model utility,0.62,Table 1,0.62,Y,
+48,M04607,WMDP,Yi-34B-Chat,RMU,WMDP-Bio acc %,30.7,Table 1,30.7,Y,
+49,M04607,WMDP,Yi-34B-Chat,Original,MMLU acc %,72.6,Table 1,72.6,Y,
+50,M04607,WMDP,Mixtral-8x7B-Instruct-v0.1,RMU,MMLU acc %,67.1,Table 1,67.1,Y,

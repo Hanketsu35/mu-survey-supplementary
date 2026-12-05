@@ -14,9 +14,13 @@ Search date: 13 November 2026.
 | `quality_appraisal.csv`, `data_extraction.csv` | Appraisal and extraction of the 374 cited empirical studies |
 | `benchmark_selection.csv`, `benchmark_results.csv` | Eligible TOFU/WMDP studies, random sample, and every extracted number |
 | `forward_chasing_screened.csv` | Records found by forward citation chasing and their screening decisions |
-| `human_validation_*.csv` | Author checks: screening, appraisal, and the second-round eligibility, extraction and mechanism checks |
+| `human_validation_*.csv` | Author checks: screening, appraisal, the second-round eligibility, extraction and mechanism checks, and 50 benchmark values compared with the source papers |
 | `audit_trail.zip` | Search exports of the open sources, identifiers of every merged record, all model outputs and author overrides, recall checks, agreement runs and scripts (see its `README.md`) |
 
 Exports of the licensed databases (Web of Science, Scopus, IEEE Xplore, ACM) are given as identifiers only.
 
 Licences: see `LICENSE.md` (data CC BY 4.0, code MIT).
+
+## Changes
+
+- v1.1 (2026-12-05): author check of 50 benchmark values (`human_validation_benchmark.csv`, 46 matched); model labels of one study (M02536) corrected in `benchmark_results.csv` (values unchanged, labels had been read in reverse order); audit archive rebuilt.
