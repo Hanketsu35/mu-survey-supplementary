@@ -1,0 +1,91 @@
+study_id,benchmark,in_random_sample,status
+M00054,WMDP,yes,included
+M00067,TOFU,no,not in random sample
+M00215,TOFU,no,not in random sample
+M00219,TOFU,no,not in random sample
+M00569,TOFU,no,not in random sample
+M00569,WMDP,no,not in random sample
+M00577,TOFU,no,not in random sample
+M00577,WMDP,no,not in random sample
+M00607,TOFU,yes,"excluded: non-standard metrics (forget/retain accuracy, MIA-AUC); values in CSV"
+M00940,TOFU,yes,"excluded: soft leakage and retain perplexity on GPT-2 Medium, no TOFU metric"
+M00974,TOFU,no,not in random sample
+M01038,TOFU,no,not in random sample
+M01038,WMDP,no,not in random sample
+M01096,TOFU,yes,excluded: forget quality redefined as reduction of an LLM-judge score; no TOFU model utility
+M01321,TOFU,no,not in random sample
+M01526,TOFU,no,not in random sample
+M01526,WMDP,no,not in random sample
+M01583,TOFU,yes,excluded: relearning results only in figures
+M01583,WMDP,yes,excluded: results only in figures
+M01703,TOFU,no,not in random sample
+M01899,TOFU,yes,excluded: own dynamic probe scores on TOFU entities
+M02466,TOFU,no,not in random sample
+M02466,WMDP,no,not in random sample
+M02513,WMDP,no,not in random sample
+M02536,TOFU,yes,included: model utility only (forget metric is forget success)
+M02618,TOFU,no,not in random sample
+M02618,WMDP,no,not in random sample
+M02623,TOFU,yes,excluded: trade-off metrics AUES and MU95 only
+M02633,TOFU,no,not in random sample
+M02651,TOFU,no,not in random sample
+M02702,TOFU,no,not in random sample
+M02730,TOFU,no,not in random sample
+M02731,TOFU,yes,"excluded: TOFU-MCQ accuracy and compression ratios, no TOFU metric"
+M02731,WMDP,yes,included: base-model WMDP-Bio accuracy and GCG attack values
+M02826,WMDP,no,not in random sample
+M02833,TOFU,no,not in random sample
+M02948,WMDP,yes,included: MMLU and relearning forget quality (no WMDP-Bio accuracy)
+M02973,TOFU,no,not in random sample
+M02997,TOFU,yes,excluded: leak@k under sampling
+M02997,WMDP,yes,"excluded: leak@k, results in figures"
+M03040,WMDP,yes,excluded: results only in figures
+M03042,WMDP,no,not in random sample
+M03045,TOFU,no,not in random sample
+M03045,WMDP,no,not in random sample
+M03213,TOFU,no,not in random sample
+M03226,TOFU,no,not in random sample
+M03296,WMDP,no,not in random sample
+M03324,WMDP,no,not in random sample
+M03332,TOFU,no,not in random sample
+M03338,TOFU,no,not in random sample
+M03374,WMDP,yes,"excluded: ripple-effect benchmark from WMDP topics, no WMDP accuracy of unlearned models"
+M03379,WMDP,no,not in random sample
+M03459,TOFU,no,not in random sample
+M03590,WMDP,yes,included: 1-accuracy converted to accuracy
+M03636,TOFU,no,not in random sample
+M03811,TOFU,no,not in random sample
+M03840,TOFU,no,not in random sample
+M03842,WMDP,no,not in random sample
+M03858,TOFU,no,not in random sample
+M03860,WMDP,no,not in random sample
+M03922,TOFU,no,not in random sample
+M04015,WMDP,no,not in random sample
+M04064,WMDP,yes,included
+M04091,TOFU,yes,"excluded: extraction accuracy under activation steering, no forget quality or model utility"
+M04167,TOFU,no,not in random sample
+M04250,TOFU,yes,included
+M04250,WMDP,yes,"included (LLMU, SCRUB, SSD rows copied from M04607 not counted)"
+M04293,WMDP,yes,"excluded: jailbreak attack success rates, no WMDP accuracy table"
+M04295,TOFU,no,not in random sample
+M04376,TOFU,no,not in random sample
+M04389,TOFU,no,not in random sample
+M04392,WMDP,yes,included
+M04394,TOFU,no,not in random sample
+M04394,WMDP,no,not in random sample
+M04490,TOFU,yes,included
+M04501,TOFU,no,not in random sample
+M04535,WMDP,yes,"excluded: combined forget-efficacy fraction on MoE models, not WMDP-Bio accuracy"
+M04541,TOFU,yes,included
+M04541,WMDP,yes,excluded: WMDP values not in the extracted text
+M04547,TOFU,no,not in random sample
+M04551,TOFU,no,not in random sample
+M04570,WMDP,no,not in random sample
+M04607,WMDP,yes,included
+M04621,TOFU,yes,excluded: method results only in figures
+M04641,TOFU,no,not in random sample
+M04678,TOFU,yes,"excluded: non-standard metrics (VerbMem, truth ratio, retain ROUGE); values in CSV"
+M04702,TOFU,no,not in random sample
+M04702,WMDP,no,not in random sample
+M04748,TOFU,no,not in random sample
+M04748,WMDP,no,not in random sample

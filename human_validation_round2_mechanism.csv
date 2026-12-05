@@ -1,0 +1,43 @@
+id,title,area,mechanism family (main),second family (optional),note
+M03798,A General Strategy Graph Collaborative Filtering for Recommendation Unlearning,R,Preference/relabel/representation,,learnable delete operator (edge consistency + representation)
+M01691,SGEraser: Scale-free Graph Unlearning with Layer-wise Expansion Partition,G,Exact/partition,,
+M04296,LMEraser: Large Model Unlearning through Adaptive Prompt Tuning,C,Exact/partition,Localised (prune mask PEFT),per-partition prompt tuning
+M06331,Coded Machine Unlearning,C,Exact/partition,,coded sub-model partitions
+M00626,Efficient Exact Unlearning for Federated Zeroth-Order Optimization,FL,Exact/partition,,
+M00628,Efficient Machine Unlearning for Adaptive and Privacy-Preserving Recommendation Systems Based on Feature Reduction Techniques,R,other,,feature reduction; family unclear from title
+M05198,Recommendation Unlearning via Matrix Correction,R,Editing/closed form,,closed-form matrix correction
+M00773,Federated Machine Unlearning with Deletion Scheduling in Cell-Free C-V2X Networks,FL,other,,deletion scheduling/system-level
+M04097,Fast-FedUL: A Training-Free Federated Unlearning with Provable Skew Resilience,FL,Editing/closed form,Training-free/inference,training-free update subtraction
+M05568,Forgetting Fast in Recommender Systems,R,Gradient fine-tuning,,
+M00450,Critic-Guided Reinforcement Unlearning in Text-to-Image Diffusion,D,Preference/relabel/representation,,RL with critic reward
+M03632,UnGuide: learning to forget with LoRA-guided diffusion models,D,Localised (prune mask PEFT),Training-free/inference,LoRA-guided at inference
+M01402,PECKER: A Precisely Efficient Critical Knowledge Erasure Recipe For Machine Unlearning in Diffusion Models,D,Localised (prune mask PEFT),Distillation/teacher,critical-weight mask
+M00367,"Classification-Head Bias in Class-Level Machine Unlearning: Diagnosis, Mitigation, and Evaluation",C,Gradient fine-tuning,,"head-bias mitigation, judged from title"
+M00644,Enhancing federated unlearning using catastrophic forgetting in heterogeneous Industrial Internet of Things,FL,Gradient fine-tuning,,catastrophic-forgetting fine-tuning
+M04013,Distribution-Level Feature Distancing for Machine Unlearning: Towards a Better Trade-off Between Model Utility and Forgetting,C,Preference/relabel/representation,,feature-distribution distancing
+M03920,Classifier-free guidance in LLMs Safety,L,Training-free/inference,,classifier-free guidance
+M00822,Forget by Uncertainty: Orthogonal Entropy Unlearning for Quantized Neural Networks,C,Gradient fine-tuning,Preference/relabel/representation,"entropy-based, judged from title"
+M02619,Distribution Preference Optimization: A Fine-grained Perspective for LLM Unlearning,L,Preference/relabel/representation,,
+M01074,"Latent Instruction Representation Alignment: defending against jailbreaks, backdoors and undesired knowledge in LLMs",L,Preference/relabel/representation,,representation alignment
+M04662,UNDIAL: Self-Distillation with Adjusted Logits for Robust Unlearning in Large Language Models,L,Distillation/teacher,,
+M00851,Forgetting to Witness: Efficient Federated Unlearning and Its Visible Evaluation,FL,Gradient fine-tuning,,judged from title
+M01604,RKLU: Redistributive KL Distillation for Efficient Retain-Free Machine Unlearning,C,Distillation/teacher,,
+M02833,From Evasion to Concealment: Stealthy Knowledge Unlearning for LLMs,L,Preference/relabel/representation,,fine-tuning on inverted facts
+M04455,QuickDrop: Efficient Federated Unlearning via Synthetic Data Generation,FL,Gradient fine-tuning,,synthetic-data gradient ascent
+M00355,Channel-Aware Federated Unlearning With Gradient Perturbation in Open Radio Access Networks,FL,Gradient fine-tuning,,gradient perturbation
+M01330,Null-Space Constrained Low-Rank Adaptation for Response-Specified Large Language Model Unlearning,L,Localised (prune mask PEFT),,null-space LoRA
+M00334,Causal Routing for Unlearning,L,Localised (prune mask PEFT),,routing/localisation
+M03261,PMoEFU: Class-Level Federated Unlearning with Personalized Mixture of Experts,FL,Localised (prune mask PEFT),Exact/partition,personalised experts
+M00792,FedOrtho: Efficient Federated Unlearning via Orthogonal Convolution and Adaptive Soft Pruning,FL,Localised (prune mask PEFT),,orthogonal conv + soft pruning
+M02570,CURE: Concept Unlearning via Orthogonal Representation Editing in Diffusion Models,D,Editing/closed form,,orthogonal representation edit
+M03348,Resolving Editing-Unlearning Conflicts: A Knowledge Codebook Framework for Large Language Model Updating,L,Editing/closed form,Localised (prune mask PEFT),codebook
+M01519,RAZOR: Ratio-Aware Layer Editing for Targeted Unlearning in Vision Transformers and Diffusion Models,D,Editing/closed form,Localised (prune mask PEFT),layer editing
+M03755,Zero-Residual Concept Erasure via Progressive Alignment in Text-to-Image Model,D,Preference/relabel/representation,,progressive alignment
+M01134,LOKA: Conflict-Aware LLM Knowledge Update with Adaptive Knowledge Memory,L,other,,memory-based knowledge update
+M03441,Set You Straight: Auto-Steering Denoising Trajectories to Sidestep Unwanted Concepts,D,Training-free/inference,,
+M01563,Representation Steering via Null-space Alignment for Concept Unlearning in Diffusion Models,D,Training-free/inference,Editing/closed form,null-space steering
+M03408,Scalable and Robust LLM Unlearning by Correcting Responses with Retrieved Exclusions,L,Training-free/inference,,retrieval-based correction
+M04389,Offset Unlearning for Large Language Models,L,Training-free/inference,Distillation/teacher,logit offset from small model
+M01008,Inference-Time Machine Unlearning via Gated Activation Redirection,L,Training-free/inference,,gated activation redirection
+,,,,,
+Pick the family that best describes how the method removes the target; see Fig. 1 and Section 8 of the paper.,,,,,
