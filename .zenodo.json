@@ -1,0 +1,12 @@
+{
+  "title": "Machine Unlearning: A Systematic Survey from Classifiers to Large Language Models — supplementary material",
+  "upload_type": "dataset",
+  "description": "Supplementary material of a systematic review of machine unlearning (3,105 included works, search date 13 November 2026): protocol with its original dated text, PRISMA 2020 and PRISMA-S checklists, search strings, screening, appraisal and extraction guides, coded list of included works, quality appraisal and data extraction of 374 cited empirical studies, benchmark result extraction, human validation samples, and an audit archive with model outputs and scripts. Data under CC BY 4.0; code in the audit archive under the MIT licence.",
+  "creators": [
+    {"name": "Kaçıkan, Egemen", "affiliation": "Izmir Institute of Technology"},
+    {"name": "Onan, Aytuğ", "affiliation": "Izmir Institute of Technology", "orcid": "0000-0002-9434-5880"}
+  ],
+  "license": "cc-by-4.0",
+  "keywords": ["machine unlearning", "systematic review", "large language models", "PRISMA"],
+  "language": "eng"
+}
