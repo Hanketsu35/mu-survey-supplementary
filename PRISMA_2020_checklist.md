@@ -22,13 +22,13 @@ figure of the paper. Page numbers are left out because the journal and preprint 
 | 12 | Effect measures | N/A: no meta-analysis. Benchmark numbers are reported as the studies report them (Sec. 9.7) |
 | 13a | Which studies were eligible for each synthesis | Sec. 2, "Works selected for synthesis"; Sec. 9.7 (benchmark eligibility rule and random sample); supplementary `benchmark_selection.csv` |
 | 13b | Data preparation for synthesis | Sec. 9.7 (method labels harmonised, studies that copy baselines flagged); `benchmark_results.csv` |
-| 13c | Tabulation and display | Tables of Secs. 4–9; Fig. 1 (mechanism map); Fig. 3 (years); Tables in Sec. 9 |
+| 13c | Tabulation and display | Tables of Secs. 4–9; Fig. 1 (mechanism map); Fig. 2 (structure of the survey); Fig. 4 (years); Tables in Sec. 9 |
 | 13d | Synthesis methods and rationale | Narrative synthesis by area with tabulation; no meta-analysis, because metrics, models and splits differ between studies (Sec. 9.7, "What can and cannot be compared") |
 | 13e | Exploring heterogeneity | Narrative, by model class and setting (Sec. 9.7; Sec. 9.11) |
 | 13f | Sensitivity analyses | Benchmark tables: the scripts also produce an all-studies run (`tools/benchmark_synth.py`, `ALL=1`, audit archive); appraisal: TOFU/MUSE retraining item re-audited (Sec. 2, "Quality appraisal") |
 | 14 | Reporting bias assessment | Not assessed formally; preprint share and author-run comparisons discussed in Sec. 2, "Threats to validity" (Evidence) and Sec. 9.8 |
 | 15 | Certainty assessment | Sec. 9.11, "Certainty of the main conclusions" (scheme adapted from GRADE) |
-| 16a | Results of search and selection | Fig. 2 (PRISMA flow, with exclusion reasons per source) |
+| 16a | Results of search and selection | Fig. 3 (PRISMA flow, with exclusion reasons per source) |
 | 16b | Studies that seemed eligible but were excluded | Sec. 2, "Author check of the cited works" (7 works, with reasons); supplementary `audit_trail.zip`, `02_screening/excluded_fulltext.csv` |
 | 17 | Study characteristics | Supplementary `included_works.csv` and `data_extraction.csv`; area tables in Secs. 4–8 |
 | 18 | Risk of bias in studies | Sec. 9.8, "Reporting quality of the appraised studies"; supplementary `quality_appraisal.csv` |

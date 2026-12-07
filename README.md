@@ -23,4 +23,6 @@ Licences: see `LICENSE.md` (data CC BY 4.0, code MIT).
 
 ## Changes
 
+- v1.2 (2026-12-07): PRISMA 2020 and PRISMA-S checklists updated to the manuscript's new figure numbering (structure tree added as Fig. 2).
+
 - v1.1 (2026-12-05): author check of 50 benchmark values (`human_validation_benchmark.csv`, 46 matched); model labels of one study (M02536) corrected in `benchmark_results.csv` (values unchanged, labels had been read in reverse order); audit archive rebuilt.
